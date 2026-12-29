@@ -6,7 +6,7 @@ I combine graduate training in applied data science with more than 15 years of i
 
 My technical interests include predictive modeling, machine learning, feature engineering, and extracting meaningful signals from large, complex datasets. I am particularly interested in applying these capabilities to real-world problems where better predictions can improve decision-making and business outcomes.
 
-I am pursuing opportunities in applied data science, machine learning, and AI across industries, including financial services, where I can contribute my analytical experience while continuing to develop technical depth.
+I am interested in applied data science, machine learning, and AI opportunities across industries where I can combine technical skills, analytical judgment, and business experience to develop predictive models, uncover actionable insights, and improve decision-making.
 
 **Education**  
 Master of Applied Data Science, University of Michigan  
